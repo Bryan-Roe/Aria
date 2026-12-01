@@ -724,7 +724,7 @@ public:
 
 #if PXT_UTF8
   uintptr_t runMethod(int idx) {
-    return ((uintptr_t(*)(BoxedString *))vtable->methods[idx])(this);
+    return ((uintptr_t (*)(BoxedString *))vtable->methods[idx])(this);
   }
   const char *getUTF8Data() { return (const char *)runMethod(4); }
   uint32_t getUTF8Size() { return (uint32_t)runMethod(5); }
