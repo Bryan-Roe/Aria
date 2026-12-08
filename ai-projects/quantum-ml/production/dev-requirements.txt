@@ -4,11 +4,11 @@
 # Install with: pip install -r requirements.txt -r dev-requirements.txt
 
 # === Testing ===
-pytest==9.1.1
+pytest==9.2.0
 requests==2.34.2          # HTTP client for test_api.py
 
 # === Type checking & linting ===
-mypy==2.2.0
+mypy==2.4.1
 
 # === Build tools (optional for local development) ===
 # pip-tools==6.14.0       # pip-compile for generating constraints.txt
