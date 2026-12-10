@@ -5,8 +5,11 @@
 constraints.txt
 dataset-requirements.txt
 docs/docs_requirements.txt
+docs/summaries/AI_SYNTAX_FIXES.md
 mount/requirements.txt
 my-agent-0b2avt/requirements.txt
+pxt_modules/base/core.cpp
+pxt_modules/base/pxtbase.h
 pyproject.toml
 requirements-dev.txt
 requirements.txt
