@@ -118,17 +118,17 @@ dep_ok = (status.get("dependency_status", {}).get(
 ```python
 # Before (BROKEN):
 self.azureai = ChatCompletionsClient(
-    endpoint = "https://models.github.ai/inference",
-    credential = AzureKeyCredential(os.environ["GITHUB_TOKEN"]),
-    api_version = "2024-12-01-preview",
-    api_version = "2024-08-01-preview",  # DUPLICATE
+    endpoint="https://models.github.ai/inference",
+    credential=AzureKeyCredential(os.environ["GITHUB_TOKEN"]),
+    api_version="2024-12-01-preview",
+    api_version="2024-08-01-preview",  # DUPLICATE
 )
 
 # After (FIXED):
 self.azureai = ChatCompletionsClient(
-    endpoint = "https://models.github.ai/inference",
-    credential = AzureKeyCredential(os.environ["GITHUB_TOKEN"]),
-    api_version = "2024-12-01-preview",
+    endpoint="https://models.github.ai/inference",
+    credential=AzureKeyCredential(os.environ["GITHUB_TOKEN"]),
+    api_version="2024-12-01-preview",
 )
 ```
 
