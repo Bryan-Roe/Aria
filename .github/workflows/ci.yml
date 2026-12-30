@@ -1,6 +1,6 @@
 concurrency:
   cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
-  group: ci-${{ github.workflow }}-${{ github.ref }}
+  group: ci-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
 
 env:
   FORCE_COLOR: '1'
@@ -318,9 +318,13 @@ jobs:
 name: CI
 
 # Canonical PR validation runs through merge-gate.yml.
-# This workflow is for branch CI and manual validation runs.
+# Run CI on main pushes and daily, even when there are no new commits.
 # cspell:words PYTHONDONTWRITEBYTECODE PYTHONUNBUFFERED elif pyppeteer
 on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *' # Daily at 03:17 UTC
   merge_group:
     branches: [main]
   pull_request:
