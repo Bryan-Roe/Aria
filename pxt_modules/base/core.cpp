@@ -1061,7 +1061,7 @@ TNumber bnot(TNumber a) {
 }
 
 //%
-TNumber ands(TNumber a, TNumber b) { BITOP(&) }
+TNumber ands(TNumber a, TNumber b){BITOP(&)}
 
 #ifdef PXT64
 #define CMPOP_RAW(op, t, f)                                                    \
